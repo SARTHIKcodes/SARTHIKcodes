@@ -1,6 +1,6 @@
-<div align="center">
-
 # Sarthik Maity
+
+<div align="center">
 
 **Full-Stack Developer · AI & Machine Learning Enthusiast · Creative Technologist**
 
@@ -10,8 +10,6 @@
 <a href="https://sarthik-art-portfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
-
-<br />
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=sarthikcodes&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219035520%3Fv%3D4&mode=light&v=2026-12-31" />
@@ -32,15 +30,17 @@ I build thoughtful digital experiences at the intersection of **software enginee
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,express,html,css,tailwind,postgres,mongodb,git,github,vscode,vercel&perline=8" alt="Technology stack" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,express,html,css,tailwind,postgres,mongodb,git,github,vscode,vercel&perline=8" alt="Technology stack" />
+
+</div>
 
 ## Selected Work
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%">
       <a href="https://github.com/SARTHIKcodes/arpita-portfolio">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sarthikcodes&i=0&r=arpita-portfolio&mode=light&v=2026-12-31" />
@@ -48,7 +48,7 @@ I build thoughtful digital experiences at the intersection of **software enginee
         </picture>
       </a>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%">
       <a href="https://github.com/SARTHIKcodes/sarthik_tech">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sarthikcodes&i=1&r=sarthik_tech&mode=light&v=2026-12-31" />
@@ -58,7 +58,7 @@ I build thoughtful digital experiences at the intersection of **software enginee
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%">
       <a href="https://github.com/SARTHIKcodes/artportfolio_v2">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sarthikcodes&i=2&r=artportfolio_v2&mode=light&v=2026-12-31" />
@@ -66,7 +66,7 @@ I build thoughtful digital experiences at the intersection of **software enginee
         </picture>
       </a>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%">
       <a href="https://github.com/SARTHIKcodes/ART_PORTFOLIO">
         <picture>
           <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=sarthikcodes&i=3&r=ART_PORTFOLIO&mode=light&v=2026-12-31" />
@@ -81,15 +81,12 @@ I build thoughtful digital experiences at the intersection of **software enginee
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sarthikcodes&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sarthikcodes&show_icons=true&hide_border=true&theme=default&title_color=0F172A&icon_color=2563EB&text_color=334155&rank_icon=github" alt="GitHub statistics" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthikcodes&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=C9D1D9" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthikcodes&layout=compact&hide_border=true&theme=default&title_color=0F172A&text_color=334155" alt="Top languages" />
-</picture>
+<a href="https://github.com/sarthikcodes">
+  <img src="https://img.shields.io/github/followers/sarthikcodes?label=Followers&style=for-the-badge&logo=github&color=111827" alt="GitHub followers" />
+</a>
+<a href="https://github.com/sarthikcodes?tab=repositories">
+  <img src="https://img.shields.io/badge/Public%20Repositories-View%20All-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Public repositories" />
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=sarthikcodes&mode=light&v=2026-12-31" />
